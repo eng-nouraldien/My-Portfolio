@@ -3,7 +3,7 @@ function loadHeader() {
     const headerHTML = `
         <header>
             <nav>
-                <div class="logo">SY <span>Tech.</span></div>
+                <div class="logo">Nour <span>Aldien.</span></div>
                 <div class="nav-links">
                     <a href="index.html" class="nav-btn">Home</a>
                     <a href="about.html" class="nav-btn">About</a>
@@ -21,7 +21,7 @@ function loadHeader() {
 function loadFooter() {
     const footerHTML = `
         <footer>
-            <p>&copy; 2026 SY Tech. All rights reserved.</p>
+            <p>&copy; 2026 Nour Aldien. All rights reserved.</p>
         </footer>
         
         <!-- الزرار العائم للتواصل -->
