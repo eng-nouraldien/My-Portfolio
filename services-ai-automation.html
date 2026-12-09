@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation | Nour Aldien</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header-container"></div>
+
+    <main class="content">
+        <div class="fade-in-element" style="margin-bottom: 50px;">
+            <a href="services.html" style="color: #4facfe; text-decoration: none; font-size: 0.95rem;">&larr; All services</a>
+            <h2 style="margin-top: 15px;">AI Automation</h2>
+            <p>Custom n8n workflows and AI agents that connect your tools and take the repetitive work off your desk. Click the project to see how it runs.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- مشروع الصيدلية -->
+            <div class="project-card fade-in-element" onclick="openModal('pharmacy')" style="cursor: pointer;">
+                <img src="Images/Pharmacy Automation/photo.jpg" alt="Pharmacy Query Automation" class="project-img">
+                <h3 style="margin-bottom: 10px;">Pharmacy Query Automation</h3>
+                <p style="font-size: 0.95rem; margin-bottom: 15px;">An intelligent automated workflow built to handle complex data processing using multi-agent systems and custom scripting.</p>
+                <div class="tags">
+                    <span class="tag">n8n</span>
+                    <span class="tag">JS Nodes</span>
+                    <span class="tag">AI Agents</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- كود النافذة المنبثقة (Modal) -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Project Title</h2>
+
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+
+                <img id="modal-img" src="" alt="Project Image">
+
+                <video id="modal-video" controls style="display: none; max-width: 100%; max-height: 50vh; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05);"></video>
+
+                <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+
+            <p id="modal-desc" style="margin-bottom: 20px;">Project Description</p>
+
+            <a id="modal-link" href="#" target="_blank" class="btn-primary" style="padding: 10px 20px; text-decoration: none; border-radius: 8px; display: inline-block;">Visit Live Site</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
