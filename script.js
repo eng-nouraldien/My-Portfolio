@@ -71,7 +71,7 @@ const projectsData = {
         desc: "A comprehensive healthcare web interface built for a hackathon. Features include responsive design, interactive UI, and high accessibility standards.",
         link: "https://eng-nouraldien.github.io/Student_Well/",
         btnText: "Visit Live Site",
-        media: Array.from({length: 15}, (_, i) => ({ type: 'image', src: `Images/Student well/student-well-${i + 1}.png` }))
+        media: Array.from({length: 15}, (_, i) => ({ type: 'image', src: `Images/Student well/v2/student-well-v2-${i + 1}.png` }))
     },
     emaar: {
         title: "Emaar Real Estate",
@@ -79,13 +79,6 @@ const projectsData = {
         link: "https://eng-nouraldien.github.io/E3maar-Group/",
         btnText: "Visit Live Site",
         media: Array.from({length: 4}, (_, i) => ({ type: 'image', src: `Images/E3maar/E3mar-${i + 1}.png` }))
-    },
-    restaurant: {
-        title: "Gourmet Restaurant",
-        desc: "An attractive and dynamic web platform for a restaurant, showcasing the digital menu, booking system interface, and engaging visuals.",
-        link: "https://eng-nouraldien.github.io/Resturant_Website/",
-        btnText: "Visit Live Site",
-        media: Array.from({length: 7}, (_, i) => ({ type: 'image', src: `Images/Resturant/restaurant-${i + 1}.jpg` }))
     },
     pharmacy: {
         title: "Pharmacy Query Automation",
