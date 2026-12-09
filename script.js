@@ -71,7 +71,7 @@ const projectsData = {
         desc: "A comprehensive healthcare web interface built for a hackathon. Features include responsive design, interactive UI, and high accessibility standards.",
         link: "https://eng-nouraldien.github.io/Student_Well/",
         btnText: "Visit Live Site",
-        media: Array.from({length: 15}, (_, i) => ({ type: 'image', src: `Images/Student well/student-well-${i + 1}.png` }))
+        media: Array.from({length: 15}, (_, i) => ({ type: 'image', src: `Images/Student well/v2/student-well-v2-${i + 1}.png` }))
     },
     emaar: {
         title: "Emaar Real Estate",
