@@ -3,96 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Nour Aldien</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Services | Nour Aldien</title>
+    <link rel="canonical" href="services.html">
+    <meta http-equiv="refresh" content="0; url=services.html">
+    <script>location.replace('services.html');</script>
 </head>
-<body>
-    <div id="header-container"></div>
-
-    <main class="content">
-        <div class="fade-in-element" style="margin-bottom: 50px;">
-            <h2>Selected Works</h2>
-            <p>Explore my latest projects across Front-End development and AI Automation.</p>
-        </div>
-        
-        <!-- القسم الأول: Front-End Development -->
-        <div class="category-section fade-in-element" style="text-align: left; margin-bottom: 60px;">
-            <h3 style="color: #fff; margin-bottom: 30px; border-bottom: 2px solid rgba(79, 172, 254, 0.3); padding-bottom: 10px; display: inline-block;">Web Development (Front-End)</h3>
-            
-            <div class="projects-grid">
-                
-                <!-- مشروع Student Well -->
-                <div class="project-card fade-in-element" onclick="openModal('studentWell')" style="cursor: pointer;">
-                    <img src="Images/Student well/v2/student-well-v2-1.png" alt="Student Well Platform" class="project-img">
-                    <h3 style="margin-bottom: 10px;">Student Well Platform</h3>
-                    <p style="font-size: 0.95rem; margin-bottom: 15px;">A responsive and interactive healthcare web interface developed specifically for a medical hackathon.</p>
-                    <div class="tags">
-                        <span class="tag">HTML/CSS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">UI/UX</span>
-                    </div>
-                </div>
-
-                <!-- مشروع Emaar -->
-                <div class="project-card fade-in-element" onclick="openModal('emaar')" style="cursor: pointer;">
-                    <img src="Images/E3maar/E3mar-1.png" alt="Emaar Real Estate" class="project-img">
-                    <h3 style="margin-bottom: 10px;">Emaar Real Estate</h3>
-                    <p style="font-size: 0.95rem; margin-bottom: 15px;">A premium, high-performance corporate website designed for a real estate agency, featuring a modern, sleek interface.</p>
-                    <div class="tags">
-                        <span class="tag">Front-End</span>
-                        <span class="tag">Corporate UI</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- القسم الثاني: AI & Automation -->
-        <div class="category-section fade-in-element" style="text-align: left;">
-            <h3 style="color: #fff; margin-bottom: 30px; border-bottom: 2px solid rgba(79, 172, 254, 0.3); padding-bottom: 10px; display: inline-block;">AI & Automation Systems</h3>
-            
-            <div class="projects-grid">
-                <!-- مشروع الصيدلية -->
-                <div class="project-card fade-in-element" onclick="openModal('pharmacy')" style="cursor: pointer;">
-                    <img src="Images/Pharmacy Automation/photo.jpg" alt="Pharmacy Query Automation" class="project-img">
-                    <h3 style="margin-bottom: 10px;">Pharmacy Query Automation</h3>
-                    <p style="font-size: 0.95rem; margin-bottom: 15px;">An intelligent automated workflow built to handle complex data processing using multi-agent systems and custom scripting.</p>
-                    <div class="tags">
-                        <span class="tag">n8n</span>
-                        <span class="tag">JS Nodes</span>
-                        <span class="tag">AI Agents</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <div id="footer-container"></div>
-
-    <!-- كود النافذة المنبثقة (Modal) -->
-    <div id="project-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal()">&times;</span>
-            <h2 id="modal-title">Project Title</h2>
-            
-            <div class="slider-container">
-                <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
-                
-                <!-- تاج الصورة -->
-                <img id="modal-img" src="" alt="Project Image">
-                
-                <!-- تاج الفيديو (مخفي افتراضياً) -->
-                <video id="modal-video" controls style="display: none; max-width: 100%; max-height: 50vh; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05);"></video>
-                
-                <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
-            </div>
-            
-            <p id="modal-desc" style="margin-bottom: 20px;">Project Description</p>
-            
-            <a id="modal-link" href="#" target="_blank" class="btn-primary" style="padding: 10px 20px; text-decoration: none; border-radius: 8px; display: inline-block;">Visit Live Site</a>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
+<body style="background: #16213e; color: #e2e8f0; font-family: 'Inter', 'Segoe UI', sans-serif; text-align: center; padding: 80px 20px;">
+    <p>My projects now live under services. <a href="services.html" style="color: #4facfe;">Go to Services</a></p>
 </body>
 </html>

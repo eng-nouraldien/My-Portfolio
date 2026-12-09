@@ -469,3 +469,24 @@ footer {
         width: 100%;
     }
 }
+/* كارت خدمة كامل قابل للضغط */
+.card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link .card-cta {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.card-cta-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #4facfe;
+    font-weight: 600;
+    font-size: 0.95rem;
+}

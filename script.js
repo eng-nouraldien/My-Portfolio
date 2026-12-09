@@ -7,8 +7,7 @@ function loadHeader() {
                 <div class="nav-links">
                     <a href="index.html" class="nav-btn">Home</a>
                     <a href="about.html" class="nav-btn">About</a>
-                    <a href="projects.html" class="nav-btn">Projects</a>
-                    <a href="reels.html" class="nav-btn">Reels</a>
+                    <a href="services.html" class="nav-btn">Services</a>
                     <a href="contact.html" class="nav-btn">Contact</a>
                 </div>
             </nav>
