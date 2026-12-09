@@ -87,13 +87,6 @@ const projectsData = {
         btnText: "Visit Live Site",
         media: Array.from({length: 7}, (_, i) => ({ type: 'image', src: `Images/Resturant/restaurant-${i + 1}.jpg` }))
     },
-    reels: {
-        title: "Reels Page",
-        desc: "A short-form video page built into the portfolio, showing the edited reels and the channel's latest shorts.",
-        link: "reels.html",
-        btnText: "Visit the Reels Page",
-        media: [{ type: 'image', src: 'Images/Reels/reels-page.jpg' }]
-    },
     pharmacy: {
         title: "Pharmacy Query Automation",
         desc: "An intelligent automated workflow built to handle complex data processing using multi-agent systems and custom scripting.\n\n* Note: Live demo is available upon request to manage API usage.",
