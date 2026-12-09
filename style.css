@@ -490,3 +490,8 @@ footer {
     font-weight: 600;
     font-size: 0.95rem;
 }
+
+/* Services cards: three in a row on wide screens */
+.services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
