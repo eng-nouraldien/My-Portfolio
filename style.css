@@ -471,7 +471,8 @@ footer {
 }
 /* كارت خدمة كامل قابل للضغط */
 .card-link {
-    display: block;
+    display: flex;
+    flex-direction: column;
     text-decoration: none;
     color: inherit;
 }
@@ -498,4 +499,13 @@ footer {
 
 .content-wide {
     width: 100%;
+}
+
+/* keep the card CTA aligned at the bottom of each card */
+.card-link .tags {
+    margin-bottom: 20px;
+}
+.card-link .card-cta,
+.card-link .card-cta-link {
+    margin-top: auto;
 }
